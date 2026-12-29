@@ -50,6 +50,16 @@ Ustanovenie § 2 vymedzuje povahu funkcie starostu a rieši tie otázky jeho pos
 
 Príklad: Starosta v roku svojho zvolenia a v nasledujúcom roku pre časovú náročnosť funkcie nevyčerpal desať dní dovolenky. Náhradu platu za tieto dni mu obec môže vyplatiť len vtedy, ak o tom rozhodne obecné zastupiteľstvo; samotný starosta si ju v rámci výkonu svojich právomocí poukázať nemôže.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [8Usam/1/2021](https://obcan.justice.sk/content/public/item/1f55eeb4-212d-4bc0-b944-32c348ce97f5) — 26. 1. 2022, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-8Usam-1-2021.md)
+  > „Kasačný súd poukazuje na ust. § 2 ods. 2 zákona č. 253/1994 Z.z., podľa ktorého sa na účely dovolenky starostu primerane použije osobitný predpis, ktorým je Zákonník práce. Ak starosta dovolenku, na ktorú mu vznikol nárok, nevyčerpá, možno mu ju preplatiť. Podľa zákona č. 253/1994 Z.z. je to však možné len za predpokladu, že obecné zastupiteľstvo o preplatení tejto dovolenky rozhodlo pozitívne.“
+  >
+  > „Kasačný súd v tejto súvislosti poukazuje na právny záver vyslovený v rozsudku Krajského súdu v Žiline v rozsudku č.k. 7CoPr/4/2016 zo dňa 4. mája 2016, s ktorým sa stotožňuje a na ktorý poukázal i správny súd, že nevyčerpaná dovolenka za skončené funkčné obdobie nezvoleného alebo opätovne zvoleného starostu neprechádza do jeho ďalšieho funkčného obdobia a môže sa preplatiť ak o tom rozhodne obecné zastupiteľstvo. Musí sa však jednať o kladné (súhlasné) vyjadrenie obecného zastupiteľstva k preplateniu nevyčerpanej dovolenky.“
+  *Poznámka:* Najvyšší správny súd tu podľa § 464 ods. 1 SSP preberá a cituje odôvodnenie uznesenia NS SR sp. zn. 4Usam/1/2020 zo 4. 5. 2021.
+- *NS SR* [4Usam/1/2020](https://obcan.justice.sk/content/public/item/b8917c10-4f3b-4724-9ccb-f3e7585ca7b7) — 4. 5. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Usam-1-2020.md)
+  > „Odkaz na použitie analógie legis je upravený priamo v ustanovení § 2 ods. 2 zákona č. 253/1994 Z. z. v poznámke 3) (Zákonník práce) a to len pri pojme dovolenka. Na iné inštitúty pracovného práva sa tento legislatívny odkaz nevzťahuje. Okrem toho v ustanovení § 2 ods. 1 zákona č. 253/1994 Z. z. je výslovná zmienka o tom, že funkcia starostu je verejná funkcia, ktorá sa nevykonáva v pracovnom pomere. Preto je analogické použitie Zákonníka práce v častiach upravujúcich pracovný pomer potrebné vylúčiť“
+
 #### DRUHÁ ČASŤ — PLATOVÉ POMERY STAROSTOV
 
 ### § 3
