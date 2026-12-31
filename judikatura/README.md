@@ -9,4 +9,8 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 2 rozhodnutia, 
 | NS SR | [4Usam/1/2020](NS-SR-4Usam-1-2020.md) | 4. 5. 2021 | uznesenie | § 2 | [NS-SR-4Usam-1-2020.md](NS-SR-4Usam-1-2020.md) |
 | NSS SR | [8Usam/1/2021](NSS-SR-8Usam-1-2021.md) | 26. 1. 2022 | uznesenie | § 2 | [NSS-SR-8Usam-1-2021.md](NSS-SR-8Usam-1-2021.md) |
 
-**Ustanovenia bez judikatúry z miestnych zdrojov (10):** § 1, § 3, § 4, § 5, § 6, § 7, § 7a, § 8, § 8a, § 9
+**Judikatúra priamo v texte komentára**
+
+[§ 4](../01-pravne-postavenie-a-platove-pomery-starostov.md#-4)
+
+**Ustanovenia bez judikatúry z miestnych zdrojov (9):** § 1, § 3, § 5, § 6, § 7, § 7a, § 8, § 8a, § 9
