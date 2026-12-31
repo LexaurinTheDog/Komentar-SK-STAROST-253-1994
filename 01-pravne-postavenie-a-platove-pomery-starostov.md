@@ -132,6 +132,14 @@ Ustanovenie § 4 dopĺňa základný vzorec podľa § 3 ods. 1 o konkrétne nás
 
 Príklad: Zastupiteľstvo obce s 4 200 obyvateľmi (4. skupina, 2,41-násobok) rozhodne o zvýšení platu starostu o 25 %. Ak obec neskôr vstúpi do ozdravného režimu, starostovi odo dňa jeho zavedenia patrí len plat podľa § 3 ods. 1 bez zvýšenia.
 
+**Rozhodnutie o plate a pokyn na jeho výplatu.** Pri posudzovaní trestnej zodpovednosti starostu bolo podstatné, kto smel určiť zvýšenie platu a akú sumu zastupiteľstvo v jednotlivých rokoch skutočne schválilo. Všeobecné súdy vychádzali z toho, že starosta poznal konkrétne sumy, ale dal pokyn vyplácať si viac. Ústavný súd považoval ich vysvetlenie prekročenia právomoci za dostatočné. Prípad sa týka rokov 2011 až 2014.
+
+*Ústavný súd SR, uznesenie zo dňa 13. 9. 2018, [IV. ÚS 490/2018](https://www.ustavnysud.sk/docDownload/052bd000-08e8-49c4-bf46-14d5a562db81).*
+
+**Staršie príplatky pri každoročnom určení platu.** Podľa skutku, z ktorého Najvyšší súd vychádzal, zastupiteľstvo určilo plat už so zvýšením o 10,95 %. Starosta dal ekonómke pokyn započítať navyše dva desaťpercentné príplatky schválené v rokoch 2008 a 2010. Pri hodnotení výplaty bolo preto potrebné odlíšiť staršie uznesenia od konkrétnych súm schválených na jednotlivé roky. Dovolací súd pri odmietnutí dovolania skutkové zistenia znovu nehodnotil.
+
+*NS SR, uznesenie zo dňa 18. 3. 2020, [3Tdo/79/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=127098), ECLI:SK:NSSR:2020:5917010028.1.*
+
 ### § 5
 
 **Znenie predpisu:**
